@@ -7,7 +7,7 @@ const Home = () => {
 
       {/* Hero Section */}
       <section className="hero">
-        <h1 className="hero-title">O&apos;lkashunoslik</h1>
+        <h1 className="hero-title">Geografik O&apos;lkashunoslik</h1>
         <p className="hero-subtitle">
           Hududlarning tabiati, ijtimoiy-iqtisodiy rivojlanishi va madaniy boyliklarini kashf eting!
         </p>
@@ -36,7 +36,7 @@ const Home = () => {
       {/* Information Section */}
       <section className="info-section">
         <div className="info-content">
-          <h2>O&apos;lkashunoslikning Ahamiyati</h2>
+          <h2>Geografik O&apos;lkashunoslikning Ahamiyati</h2>
           <p>
             O&apos;lkashunoslik orqali hududlarning tabiiy resurslari, iqtisodiy imkoniyatlari va madaniy
             boyliklari haqida kengroq ma&apos;lumot olish imkoniyatiga ega bo&apos;lasiz.

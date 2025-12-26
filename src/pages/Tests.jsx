@@ -15,7 +15,7 @@ const Tests = () => {
   return (
     <div className="tests-container">
       <section className="additional-section">
-        <h1 className="hero-title">O&apos;lkashunoslik Testlari</h1>
+        <h1 className="hero-title">Geografik O&apos;lkashunoslik Testlari</h1>
         <p className="hero-subtitle">
           Hududlarning tabiati, ijtimoiy-iqtisodiy rivojlanishi va madaniy
           boyliklarini o&apos;rganing!

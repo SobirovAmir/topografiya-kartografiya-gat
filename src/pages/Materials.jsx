@@ -7,7 +7,7 @@ const Materials = () => {
 
   return (
     <div className="materials-container">
-      <h1 className="title">O&apos;lkashunoslik Darslari</h1>
+      <h1 className="title">Geografik O&apos;lkashunoslik Darslari</h1>
       <div className="lessons-grid">
         {lessons.map((lesson) => (
           <div key={lesson} className="lesson-card">
