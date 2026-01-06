@@ -7,7 +7,7 @@ const Footer = () => {
   return (
     <footer className="bottom-footer">
       <p>Muallif: <strong>Sabirova Nilufar Tairovna</strong></p>
-      <p>© {currentYear}. Barcha huquqlar himoyalangan.</p>
+      <p>© 2025. Barcha huquqlar himoyalangan.</p>
     </footer>
   );
 };
